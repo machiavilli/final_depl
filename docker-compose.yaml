@@ -3,7 +3,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: jhames_app
+    container_name: cay_app
     ports:
       - "8000:80"
     volumes:
@@ -32,7 +32,7 @@ services:
 
 #   db:
 #     image: mysql:8.0
-#     container_name: jhames_db
+#     container_name: cay_db
 #     environment:
 #       MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
 #       MYSQL_DATABASE: ${MYSQL_DATABASE}
